@@ -1,3 +1,6 @@
+[Source code](https://github.com/YaroslavBrichko/Lib/blob/master/EventHandlerAsync.cs)
+
+Usage:
 ````C#
 //declare event
 event Func<object, EventArgs, System.Threading.Tasks.Task> MyEventAsync;
